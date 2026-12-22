@@ -1,9 +1,10 @@
 # Hi there, I'm Nasier! 👋
 
-I'm an IT support professional in Fort Worth, TX, moving into help desk and desktop support. I'm finishing a B.S. in Cybersecurity at Western Governors University and bring five years of healthcare experience, where I document under HIPAA standards with 98% accuracy and handle time-sensitive escalations.
+I'm a cybersecurity student student at Western Governors University with strong interests in Networking, Cloud infrastructure, and IT Systems. 
 
 I like troubleshooting hardware, software, and networks, and I build and repair PCs and home networks in my spare time.
 
+My current focus is strengthening my skills in IT Fundamentals, cloud services, automation, and security.
 ## 🎓 Certifications
 
 <p>
