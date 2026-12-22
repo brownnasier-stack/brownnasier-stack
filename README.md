@@ -11,7 +11,7 @@ I like troubleshooting hardware, software, and networks, and I build and repair 
     <img src="images/comptia-a-plus.png" width="120" alt="CompTIA A+">
   </a>
   <a href="https://www.credly.com/badges/0ebc5ab2-e399-4ad8-9d8c-32372e5b7e26/public_url">
-    <img src="images/comptia-network-plus.png" width="120" alt="CompTIA Network+">
+    <img width="162" height="162" alt="comptia-network-plus.png" src="https://github.com/user-attachments/assets/3574027a-72fd-400a-b30d-4b3836de7706" />
   </a>
 </p>
 
