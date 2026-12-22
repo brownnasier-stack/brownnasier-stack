@@ -1,6 +1,6 @@
 # Hi there, I'm Nasier! 👋
 
-I'm a cybersecurity student student at Western Governors University with strong interests in Networking, Cloud infrastructure, and IT Systems. 
+I'm a cybersecurity student at Western Governors University with strong interests in Networking, Cloud infrastructure, and IT Systems. 
 
 I like troubleshooting hardware, software, and networks, and I build and repair PCs and home networks in my spare time.
 
