@@ -8,7 +8,7 @@ I like troubleshooting hardware, software, and networks, and I build and repair 
 
 <p>
   <a href="[YOUR-CREDLY-A-PLUS-URL](https://www.credly.com/badges/5f843151-5561-4418-9eeb-9b80ac769485/public_url)">
-    <img src="images/comptia-a-ce-certification 1" width="120" alt="CompTIA A+">
+    <img src="images/comptia-a-plus.png" width="120" alt="CompTIA A+">
   </a>
   <a href="https://www.credly.com/badges/0ebc5ab2-e399-4ad8-9d8c-32372e5b7e26/public_url">
     <img src="images/comptia-network-plus.png" width="120" alt="CompTIA Network+">
