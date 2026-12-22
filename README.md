@@ -7,7 +7,7 @@ I like troubleshooting hardware, software, and networks, and I build and repair 
 ## 🎓 Certifications
 
 <p>
-  <a href="[YOUR-CREDLY-A-PLUS-URL](https://www.credly.com/badges/5f843151-5561-4418-9eeb-9b80ac769485/public_url)">
+  <a href="https://www.credly.com/badges/5f843151-5561-4418-9eeb-9b80ac769485/public_url">
     <img width="162" height="162" alt="comptia-a-plus.png" src="https://github.com/user-attachments/assets/4dff9e30-d5f5-441a-b04f-0aeeda2049e0" />
   </a>
   <a href="https://www.credly.com/badges/0ebc5ab2-e399-4ad8-9d8c-32372e5b7e26/public_url">
